@@ -54,7 +54,7 @@ Installable packages for several other WD My Cloud models are available in the [
 
 ## Installation
 
-1. Download the `.bin` package matching your NAS model from the [v1.1.6 GitHub release](https://github.com/EventuallyFixed/EncDiskManager/releases/tag/v1.1.4).
+1. Download the `.bin` package matching your NAS model from the [v1.1.6 GitHub release](https://github.com/EventuallyFixed/EncDiskManager/releases/tag/v1.1.6).
 2. On the NAS, open the WD My Cloud dashboard and use the Apps page's manual installation option to install the package.
 3. Launch **Encrypted Disk Manager** from the NAS dashboard, using **HTTPS**.
 4. On first use, retrieve the one-time administrator setup code over SSH, then use it to create an administrator password.
